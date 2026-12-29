@@ -153,21 +153,7 @@ setupProjectLink("recipeLink", projectLinks.recipe);
 setupProjectLink("aquaLink", projectLinks.aqua);
 
 
-/* 6. CV DOWNLOAD */
-
-const heroCv = document.getElementById("heroCv");
-
-if (heroCv) {
-
-  heroCv.addEventListener("click", event => {
-
-    event.preventDefault();
-
-    alert("Your CV PDF will be connected here soon! 💗");
-
-  });
-
-}
+/* 6. CV 
 
 
 /* 7. SOCIAL MEDIA LINKS */
