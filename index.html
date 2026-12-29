@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3ef">
+  <meta name="description" content="Zainab - Junior Full-Stack Web Developer Portfolio">
+  <title>Zainab | Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <a href="#home" class="logo">Z<span>.</span></a>
+
+    <nav class="nav" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#work">Work</a>
+      <a href="#services">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☾</button>
+      <a href="#contact" class="talk-btn">Let's Talk ↗</a>
+      <button id="menuToggle" class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+
+      <div class="hero-content" data-reveal>
+        <p class="eyebrow">HELLO, I'M A JUNIOR DEVELOPER</p>
+
+        <h1>
+          FULL-STACK<br>
+          <span>DEVELOPER</span>
+        </h1>
+
+        <p class="hero-description">
+          I build modern, beautiful and user-friendly
+          web applications with passion and creativity.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#work" class="primary-btn">Explore My Work ↗</a>
+          <a href="#" class="secondary-btn" id="heroCv">Download CV ↓</a>
+        </div>
+
+        <div class="hero-location">
+          <span>📍</span>
+          Marrakech, Morocco
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="hero-decoration"></div>
+
+        <div class="hero-card">
+          <div class="code-window">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+
+            <div class="code-content">
+              <p><span class="code-purple">const</span> developer = {</p>
+              <p class="code-indent">name: <span class="code-green">"Zainab"</span>,</p>
+              <p class="code-indent">role: <span class="code-green">"Full-Stack"</span>,</p>
+              <p class="code-indent">passion: <span class="code-green">"Creating"</span></p>
+              <p>};</p>
+              <p class="code-comment">// Building something amazing ✨</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-star star-one">✦</div>
+        <div class="floating-star star-two">✧</div>
+
+        <div class="hero-caption">
+          <span>CREATIVE MIND</span>
+          <span>DEVELOPER HEART ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats section">
+      <div class="stat-item" data-reveal>
+        <span class="stat-icon">✧</span>
+        <h2>Web</h2>
+        <p>Development</p>
+      </div>
+
+      <div class="stat-item" data-reveal>
+        <span class="stat-icon">▣</span>
+        <h2>Full-Stack</h2>
+        <p>Development</p>
+      </div>
+
+      <div class="stat-item" data-reveal>
+        <span class="stat-icon">♡</span>
+        <h2>Creative</h2>
+        <p>Solutions</p>
+      </div>
+
+      <div class="stat-item" data-reveal>
+        <span class="stat-icon">✦</span>
+        <h2>Always</h2>
+        <p>Learning</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="work">
+
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">MY RECENT WORK</p>
+          <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <p class="heading-description">
+          A selection of applications and ideas I've worked on.
+        </p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-image stock-placeholder">
+            <span class="placeholder-icon">▦</span>
+            <span class="placeholder-label">PROJECT PREVIEW</span>
+            <span class="project-number">01</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <p class="project-category">WEB APPLICATION</p>
+              <h3>Stock Management</h3>
+            </div>
+            <a href="#" class="project-link" id="stockLink" aria-label="View Stock Management project">↗</a>
+          </div>
+
+          <p class="project-description">
+            A web application for managing products, categories and inventory.
+          </p>
+
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-image recipe-placeholder">
+            <span class="placeholder-icon">♡</span>
+            <span class="placeholder-label">PROJECT PREVIEW</span>
+            <span class="project-number">02</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <p class="project-category">FOOD APPLICATION</p>
+              <h3>FindRecipe</h3>
+            </div>
+            <a href="#" class="project-link" id="recipeLink" aria-label="View FindRecipe project">↗</a>
+          </div>
+
+          <p class="project-description">
+            A modern recipe discovery application with a beautiful user interface.
+          </p>
+
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-image aqua-placeholder">
+            <span class="placeholder-icon">💧</span>
+            <span class="placeholder-label">PROJECT PREVIEW</span>
+            <span class="project-number">03</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <p class="project-category">HEALTH & LIFESTYLE</p>
+              <h3>AquaReminder</h3>
+            </div>
+            <a href="#" class="project-link" id="aquaLink" aria-label="View AquaReminder project">↗</a>
+          </div>
+
+          <p class="project-description">
+            A hydration tracking application with daily goals and reminders.
+          </p>
+
+          <div class="tech-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-image future-placeholder">
+            <span class="placeholder-icon">✧</span>
+            <span class="placeholder-label">COMING SOON</span>
+            <span class="project-number">04</span>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <p class="project-category">UPCOMING PROJECT</p>
+              <h3>More Coming Soon</h3>
+            </div>
+            <span class="project-link">✦</span>
+          </div>
+
+          <p class="project-description">
+            More creative ideas and applications are currently in development.
+          </p>
+
+          <div class="tech-tags">
+            <span>Learning</span><span>Building</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="services">
+
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">MY EXPERTISE</p>
+          <h2>Tools & <span>Technologies</span></h2>
+        </div>
+      </div>
+
+      <div class="skills-layout">
+
+        <div class="skills-box" data-reveal>
+          <h3>Development Stack</h3>
+
+          <div class="skills-grid">
+            <div class="skill-item"><span>🌐</span> HTML</div>
+            <div class="skill-item"><span>🎨</span> CSS</div>
+            <div class="skill-item"><span>⚡</span> JavaScript</div>
+            <div class="skill-item"><span>🐘</span> PHP</div>
+            <div class="skill-item"><span>🔴</span> Laravel</div>
+            <div class="skill-item"><span>⚛️</span> React</div>
+            <div class="skill-item"><span>🗄️</span> MySQL</div>
+            <div class="skill-item"><span>🍃</span> MongoDB</div>
+          </div>
+        </div>
+
+        <div class="process-box" data-reveal>
+          <h3>How I Work</h3>
+
+          <div class="process-item">
+            <span class="process-number">01</span>
+            <div>
+              <h4>DISCOVER</h4>
+              <p>Understanding the idea and requirements.</p>
+            </div>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">02</span>
+            <div>
+              <h4>PLAN</h4>
+              <p>Organizing the structure and user experience.</p>
+            </div>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">03</span>
+            <div>
+              <h4>DEVELOP</h4>
+              <p>Building functional and responsive websites.</p>
+            </div>
+          </div>
+
+          <div class="process-item">
+            <span class="process-number">04</span>
+            <div>
+              <h4>IMPROVE</h4>
+              <p>Testing, learning and refining the result.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section class="section education" id="education">
+
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow">MY LEARNING JOURNEY</p>
+          <h2>Education & <span>Certifications</span></h2>
+        </div>
+
+        <p class="heading-description">
+          My academic background and continuous learning journey.
+        </p>
+      </div>
+
+      <div class="education-grid">
+
+        <article class="education-card" data-reveal>
+          <div class="education-icon">🎓</div>
+
+          <p class="education-label">EDUCATION</p>
+
+          <h3>Specialized Technician Diploma</h3>
+
+          <p class="education-course">
+            Digital Development – Web Full Stack
+          </p>
+
+          <div class="education-line"></div>
+
+          <p class="education-description">
+            Academic training in web development, programming,
+            databases and building full-stack applications.
+          </p>
+
+          <span class="education-tag">Développement Digital</span>
+        </article>
+
+        <article class="education-card" data-reveal>
+          <div class="education-icon">📚</div>
+
+          <p class="education-label">CONTINUOUS LEARNING</p>
+
+          <h3>Technology & Self-Learning</h3>
+
+          <p class="education-course">
+            Improving my development skills
+          </p>
+
+          <div class="education-line"></div>
+
+          <p class="education-description">
+            Exploring modern technologies, practicing through
+            personal projects and continuously improving my skills.
+          </p>
+
+          <span class="education-tag">Always Learning</span>
+        </article>
+
+      </div>
+
+      <p class="education-note" data-reveal>
+        More certifications and achievements will be added as I grow.
+      </p>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+
+      <div class="about-content" data-reveal>
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+        <h2>
+          Turning ideas into
+          <span>digital experiences.</span>
+        </h2>
+
+        <p>
+          I'm a junior Full-Stack Web Developer passionate
+          about creating useful, elegant and responsive
+          digital experiences.
+
+          I enjoy learning new technologies, solving
+          problems and turning ideas into real projects.
+        </p>
+
+        <a href="#contact" class="primary-btn">Let's Connect ↗</a>
+      </div>
+
+      <div class="about-decoration" data-reveal>
+        <span>DESIGN</span>
+        <span>&</span>
+        <span>DEVELOPMENT</span>
+        <span class="about-star">✧</span>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-banner section" id="contact" data-reveal>
+
+      <div>
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's create something <span>meaningful.</span></h2>
+        <p>I'm open to opportunities, collaborations and new challenges.</p>
+      </div>
+
+      <a href="mailto:YOUR_EMAIL@example.com" class="contact-btn">
+        Let's Work Together ↗
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <a href="#home" class="logo">Z<span>.</span></a>
+
+    <p>Designed & Developed with ♡ by Zainab</p>
+
+    <div class="social-links">
+      <a href="#" id="githubLink">GitHub</a>
+      <a href="#" id="linkedinLink">LinkedIn</a>
+      <a href="mailto:YOUR_EMAIL@example.com">Email</a>
+    </div>
+
+    <p class="copyright">
+      © <span id="year"></span> Zainab. All rights reserved.
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
